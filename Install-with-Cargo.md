@@ -8,7 +8,7 @@ cargo install i3-autolayout
 ```
 
 # Run the Service
-To run the service when i3 is started, just append the following statement in the i3 configuration file (i.e. `~/.config/i3/config`):
+To run the service when i3 starts, just append the following statement in the i3 configuration file (i.e. `~/.config/i3/config`):
 ```
 exec --no-startup-id i3-autolayout
 ```

@@ -1,5 +1,5 @@
 # Requirements
-* `rust` tool-chain installed. [Check this page](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
+* *`rust` toolchain* installed. [Check this page](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
 
 # Install
 Open a terminal and run the following command:

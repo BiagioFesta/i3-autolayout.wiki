@@ -37,7 +37,7 @@ You need to specify the prefix where the binary and the systemd unit will be pla
 sudo ./install.sh --prefix /usr
 ```
 
-# Starting the service
+# Run the Service
 
 If you have installed the systemd service unit, you can start the service within your i3 configuration.
 

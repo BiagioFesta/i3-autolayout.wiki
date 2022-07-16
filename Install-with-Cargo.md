@@ -1,5 +1,7 @@
 # Requirements
-* *`rust` toolchain* installed. [Check this page](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
+* [i3wm](https://i3wm.org/): of course.
+  * If using Wayland [sway](https://swaywm.org/) is an i3 alternative and it should be compatible with this service.
+* [Rust](https://www.rust-lang.org/) toolchain: for compiling this code base. [Check this page](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
 
 # Install
 Open a terminal and run the following command:

@@ -24,7 +24,7 @@ cargo build --release
 # Install
 What you essentially need is just the binary of the service. 
 
-By default, the binary can be found the directory `target/release/i3-autolayout` (no additional dependencies should be needed). 
+By default, the binary can be found in the directory `target/release/i3-autolayout` (no additional dependencies should be needed). 
 
 You can copy it in a convenient place within your filesystem and run it as daemon (e.g., run at i3 startup with the `exec` command in your i3 configuration).
 

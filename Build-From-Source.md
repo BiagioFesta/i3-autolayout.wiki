@@ -1,9 +1,8 @@
 # Requirements
 
-* [i3wm](https://i3wm.org/): of course, you need the i3 window manager as `i3-autolayout` is more "like a plugin for it".
+* [i3wm](https://i3wm.org/): of course.
   * If using Wayland [sway](https://swaywm.org/) is an i3 alternative and it should be compatible with this service.
-* [Rust](https://www.rust-lang.org/) toolchain: for compiling this code base.
-  * You can easily install rust via [`rustup`](https://rustup.rs/).
+* [Rust](https://www.rust-lang.org/) toolchain: for compiling this code base. [Check this page](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
   
 # Compiling
 

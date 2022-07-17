@@ -1,5 +1,5 @@
 # i3-autolayout
-`i3-autolayout` is a simple service which helps keep a reasonable windows layout for your i3 manager.
+[`i3-autolayout`](https://github.com/BiagioFesta/i3-autolayout) is a simple service which helps keep a reasonable windows layout for your i3 manager.
 
 # Install
 1. Ensure you have *Rust toolchain*: [guide](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).

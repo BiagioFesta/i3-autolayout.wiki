@@ -5,4 +5,4 @@
 1. Ensure you have *Rust toolchain*: [guide](https://github.com/BiagioFesta/i3-autolayout/wiki/Obtaining-Rust-Toolchain).
 2. Install `i3-autolayout`. You can use *one* of the following methods:
   - [Install with Cargo](https://github.com/BiagioFesta/i3-autolayout/wiki/Install-with-Cargo).
-  - [Install from Source (as systemd service)](https://github.com/BiagioFesta/i3-autolayout/wiki/Install-from-Source).
+  - [Install from Source (as `systemd` service)](https://github.com/BiagioFesta/i3-autolayout/wiki/Install-from-Source).

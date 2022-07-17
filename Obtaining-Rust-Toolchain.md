@@ -3,7 +3,7 @@ In order to install `i3-autolayout` you will need a *rust toolchain*.
 
 To obtain a rust toolchain (if you don't have it already), you can just use [`rustup` installer](https://rustup.rs/).
 
-## Check Toolchain
+## Check
 
 Check you have `cargo` binary correctly available in your system. Run the following command in a terminal:
 ```

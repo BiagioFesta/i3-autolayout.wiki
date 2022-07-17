@@ -10,4 +10,4 @@ Check you have `cargo` binary correctly available in your system. Run the follow
 which cargo > /dev/null 2>&1 && echo "Cargo installed: OK" || echo "Cargo NOT installed: FAILURE"
 ```
 
-If everything correctly works, you should see the following output: `Cargo installed: OK`
+If everything correctly works, you should see the following output: `Cargo installed: OK`.

@@ -24,6 +24,8 @@ This service is the command which automatically organizes the layout of your win
 
 ## TabMode
 
+*Available from the version 0.2.0*
+
 Personally, I sometimes find myself in the situation when I have a bunch of opened windows on a workspace. 
 However, at one point I could need to focus on a single window at a time; moreover, the windows might be too small in the current layout. 
 

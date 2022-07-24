@@ -8,7 +8,7 @@
 
 * Clone the repository:
 ```
-git clone https://github.com/BiagioFesta/i3-autolayout.git
+git clone --branch latest-release https://github.com/BiagioFesta/i3-autolayout.git
 ```
 
 * Check out the project directory:

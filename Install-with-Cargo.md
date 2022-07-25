@@ -9,6 +9,11 @@ Open a terminal and run the following command:
 cargo install i3-autolayout
 ```
 
+This command will just install the binary in the *cargo user* directory (generally, `~/.cargo/bin/i3-autolayout`). 
+
+The cargo directory is already in `$PATH`, so you should be already able to directly call the binary; 
+try `i3-autolayout --version`.
+
 # Run the Service
 To run the service when i3 starts, just append the following statement in your i3 configuration file (generally, `~/.config/i3/config`):
 ```

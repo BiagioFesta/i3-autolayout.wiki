@@ -19,3 +19,9 @@ To run the service when i3 starts, just append the following statement in your i
 ```
 exec --no-startup-id i3-autolayout autolayout
 ```
+
+# Uninstall
+You can easily uninstall the binary by opening a terminal and run the following command:
+```
+cargo uninstall i3-autolayout
+```

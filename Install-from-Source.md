@@ -42,10 +42,10 @@ If you have installed the systemd service unit, you can start the service within
 
 Reload the list of installed units:
 ```
-systemctl --user daemon-reload
+systemctl daemon-reload
 ```
 
 Append the following statement to your i3 configuration file (i.e. `~/.config/i3/config`):
 ```
-exec_always systemctl --user start i3-autolayout
+exec_always --no-startup-id systemctl start i3-autolayout
 ```
